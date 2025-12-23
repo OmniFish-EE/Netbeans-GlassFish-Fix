@@ -1,0 +1,3 @@
+Manifest-Version: 1.0
+OpenIDE-Module-Localizing-Bundle: ee/omnifish/netbeans/glassfish/fix/Bundle.properties
+
