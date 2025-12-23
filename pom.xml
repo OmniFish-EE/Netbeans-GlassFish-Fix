@@ -3,8 +3,20 @@
     <modelVersion>4.0.0</modelVersion>
     <groupId>ee.omnifish</groupId>
     <artifactId>Netbeans-GlassFish-7.1-fix-by-OmniFish</artifactId>
-    <version>1.0.0-SNAPSHOT</version>
+    <version>0.1</version>
     <packaging>nbm</packaging>
+    
+    <licenses>
+        <license>
+            <name>MIT License</name>
+            <url>https://opensource.org/licenses/MIT</url>
+            <distribution>repo</distribution>
+        </license>
+    </licenses>
+    
+    <organization>
+        <name>OmniFish</name>
+    </organization>
     <build>
         <plugins>
             <plugin>
@@ -12,6 +24,12 @@
                 <artifactId>nbm-maven-plugin</artifactId>
                 <version>14.4</version>
                 <extensions>true</extensions>
+                <configuration>
+                    <nbm>
+                        <licenseName>MIT License</licenseName>
+                        <licenseFile>${basedir}/LICENSE</licenseFile>
+                    </nbm>
+                </configuration>
             </plugin>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
